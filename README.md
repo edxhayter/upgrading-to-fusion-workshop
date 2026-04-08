@@ -8,41 +8,17 @@ The goal: gain hands-on experience troubleshooting and adapting real-world patte
 
 ## 🚀 How to use this repo  
 
-1. **Create your branch**  
-   - Branch off `main` using the format:  
-     ```
-     firstname_lastname_fusion_migration
-     ```
+1. Screenshot 1
+![alt text](image-1.png)
+![alt text](image.png)
 
-2. **Migrate the project**  
-   - update the `profiles.yml` and/or the `dbt_project.yml` file to use your Snowflake `ZNA` creds
-   - Make sure you run `dbt seed` in dbt Core first to create the underlying data sources
-   - Update the repo from dbt Core to dbt Fusion.
-     - In VS Code, start by running the migration helper `dbtf init --fusion-upgrade` and follow the workflow
-     - This will run the autofix package, anything left over will need to be converted by hand
-   - Work through both the **hard blockers** (things that prevent Fusion from compiling/running until fixed) and **soft blockers** (warnings, best practices, or optional improvements).  
+Ran dbt-autofix on deprecations and packages.
+Still left 15 warnings!
 
-3. **Publish your work**  
-   - Push your branch to GitHub.  
-   - Open a PR for review so others can see how you approached the migration.  
 
----
+Used manual fixes and the dbt agent skills with NPX chat to address the remaining issues.
 
-## 🔒 Hard vs Soft Blockers  
+![alt text](image-2.png)
 
-- **Hard blockers**: Must be fixed before Fusion will run (e.g., deprecated configs, broken macros).  
-- **Soft blockers**: Won’t prevent execution but highlight patterns that should be updated for maintainability or Fusion best practices (e.g., model naming, semantic configs).  
+Compiled successfully with no errors or warnings
 
----
-
-## 📚 Why this repo exists  
-
-Migrating from dbt Core to dbt Fusion often involves resolving subtle differences in configuration, orchestration, and semantics. This training repo provides a **safe sandbox** to practice:  
-
-- Identifying blockers  
-- Applying migration strategies  
-- Gaining confidence before working with customer projects  
-
----
-
-👉 Ready to go? Clone the repo, create your branch, and start your migration journey.

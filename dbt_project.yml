@@ -18,6 +18,8 @@ clean-targets:
 
 vars:
   "dbt_date:time_zone": "America/Los_Angeles"
+  # dbt_utils legacy surrogate_key macro backward compatibility
+  surrogate_key_treat_nulls_as_empty_strings: true
   # Saved query export configuration - soft blocker
   enable_saved_query_exports: true
   saved_query_export_path: "exports/saved_queries"
